@@ -5,6 +5,7 @@ export interface Note {
   title: string;
   description: string;
   priority: Priority;
+  completed: boolean;
   createdAt: string;
   updatedAt: string;
 }
